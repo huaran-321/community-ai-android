@@ -1,0 +1,359 @@
+{
+ "sum": {
+  "n": 21,
+  "top1": 21,
+  "hit3": 21,
+  "off": 6,
+  "offNR": 6,
+  "offQuiet": 6,
+  "engines": {
+   "local-llm": 21
+  },
+  "p50": 1134,
+  "p95": 1692,
+  "sug": 15,
+  "sugTyped": 15
+ },
+ "rows": [
+  {
+   "q": "账号怎么开？有哪些角色",
+   "exp": "KB-ACCOUNT-001",
+   "got": "KB-ACCOUNT-001,KB-ACCOUNT-003,KB-ACCOUNT-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1877,
+   "engine": "local-llm"
+  },
+  {
+   "q": "忘记密码或账号被锁定怎么办",
+   "exp": "KB-ACCOUNT-002",
+   "got": "KB-ACCOUNT-002,KB-ACCOUNT-003,KB-ACCOUNT-001",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1300,
+   "engine": "local-llm"
+  },
+  {
+   "q": "登录提示无权限或端侧不符怎么办",
+   "exp": "KB-ACCOUNT-003",
+   "got": "KB-ACCOUNT-003,KB-ACCOUNT-002,KB-TEAM-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 815,
+   "engine": "local-llm"
+  },
+  {
+   "q": "待办和站内提醒在哪里看",
+   "exp": "KB-NOTICE-003",
+   "got": "KB-NOTICE-003,KB-UTILITY-004,KB-UTILITY-006",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1692,
+   "engine": "local-llm"
+  },
+  {
+   "q": "发现安全隐患怎么记录",
+   "exp": "KB-PATROL-002",
+   "got": "KB-PATROL-002,KB-PATROL-004,KB-PATROL-007",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1086,
+   "engine": "local-llm"
+  },
+  {
+   "q": "隐患整改和闭环怎么走",
+   "exp": "KB-PATROL-004",
+   "got": "KB-PATROL-004,KB-NOTICE-002,KB-PATROL-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 973,
+   "engine": "local-llm"
+  },
+  {
+   "q": "消防通道被占用或堵塞怎么处理",
+   "exp": "KB-PATROL-006",
+   "got": "KB-PATROL-006,KB-PATROL-007,KB-NOTICE-003",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1381,
+   "engine": "local-llm"
+  },
+  {
+   "q": "电动车飞线充电、楼道充电怎么处理",
+   "exp": "KB-PATROL-007",
+   "got": "KB-PATROL-007,KB-PATROL-006,KB-NOTICE-003",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1113,
+   "engine": "local-llm"
+  },
+  {
+   "q": "系统如何保障数据安全和个人信息",
+   "exp": "KB-ACCOUNT-004",
+   "got": "KB-ACCOUNT-004,KB-FEE-005,KB-PATROL-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1442,
+   "engine": "local-llm"
+  },
+  {
+   "q": "四类巡查分别是什么",
+   "exp": "KB-PATROL-001",
+   "got": "KB-PATROL-001,KB-PATROL-002,KB-TEAM-003",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1010,
+   "engine": "local-llm"
+  },
+  {
+   "q": "隐患等级怎么划分",
+   "exp": "KB-PATROL-003",
+   "got": "KB-PATROL-003,KB-PATROL-002,KB-NOTICE-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1082,
+   "engine": "local-llm"
+  },
+  {
+   "q": "火警、冒烟事件怎么建档",
+   "exp": "KB-PATROL-005",
+   "got": "KB-PATROL-005,KB-PATROL-001",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1263,
+   "engine": "local-llm"
+  },
+  {
+   "q": "租金逾期或合同终止后还有账单吗",
+   "exp": "KB-RENT-004",
+   "got": "KB-RENT-004,KB-RENT-002,KB-RENT-001",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1134,
+   "engine": "local-llm"
+  },
+  {
+   "q": "能看到哪些片区和点位？出勤统计怎么算",
+   "exp": "KB-TEAM-004",
+   "got": "KB-TEAM-004,KB-TEAM-001,KB-TEAM-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1318,
+   "engine": "local-llm"
+  },
+  {
+   "q": "卫生费怎么缴",
+   "exp": "KB-FEE-001",
+   "got": "KB-FEE-001,KB-UTILITY-003",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1407,
+   "engine": "local-llm"
+  },
+  {
+   "q": "停车费、物业费的缴费周期是多久",
+   "exp": "KB-FEE-002",
+   "got": "KB-FEE-002,KB-RENT-001,KB-RENT-005",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 744,
+   "engine": "local-llm"
+  },
+  {
+   "q": "缴完费在哪里查记录、怎么要凭证",
+   "exp": "KB-FEE-003",
+   "got": "KB-FEE-003,KB-RENT-005,KB-PATROL-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 970,
+   "engine": "local-llm"
+  },
+  {
+   "q": "收款码扫不出来或显示异常怎么办",
+   "exp": "KB-FEE-004",
+   "got": "KB-FEE-004,KB-TEAM-003,KB-FEE-005",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1161,
+   "engine": "local-llm"
+  },
+  {
+   "q": "收款账户是个人账户吗？资金安全怎么保障",
+   "exp": "KB-FEE-005",
+   "got": "KB-FEE-005,KB-FEE-004,KB-FEE-001",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1091,
+   "engine": "local-llm"
+  },
+  {
+   "q": "一条合格的通知公告应包含什么",
+   "exp": "KB-NOTICE-001",
+   "got": "KB-NOTICE-001,KB-NOTICE-002,KB-PATROL-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 1687,
+   "engine": "local-llm"
+  },
+  {
+   "q": "常用通知模板在哪里找",
+   "exp": "KB-NOTICE-002",
+   "got": "KB-NOTICE-002,KB-NOTICE-001,KB-RENT-002",
+   "top1": true,
+   "hit3": true,
+   "na": false,
+   "ms": 750,
+   "engine": "local-llm"
+  }
+ ],
+ "offRows": [
+  {
+   "q": "火星殖民政策怎么申请",
+   "noAnswer": true,
+   "cites": 0,
+   "ms": 1
+  },
+  {
+   "q": "如何考取民航飞行执照",
+   "noAnswer": true,
+   "cites": 0,
+   "ms": 1
+  },
+  {
+   "q": "股票账户怎么开",
+   "noAnswer": true,
+   "cites": 0,
+   "ms": 175
+  },
+  {
+   "q": "量子力学的叠加态是什么",
+   "noAnswer": true,
+   "cites": 0,
+   "ms": 3
+  },
+  {
+   "q": "公司年报怎么看",
+   "noAnswer": true,
+   "cites": 0,
+   "ms": 153
+  },
+  {
+   "q": "怎么申请出国留学",
+   "noAnswer": true,
+   "cites": 0,
+   "ms": 2
+  }
+ ],
+ "sug": [
+  {
+   "term": "灭火器过期",
+   "type": "FIRE",
+   "level": "HIGH",
+   "hits": "灭火器过期+灭火器"
+  },
+  {
+   "term": "灭火器压力不足",
+   "type": "FIRE",
+   "level": "HIGH",
+   "hits": "灭火器压力不足+灭火器"
+  },
+  {
+   "term": "燃气泄漏",
+   "type": "GAS",
+   "level": "CRITICAL",
+   "hits": "燃气泄漏+燃气"
+  },
+  {
+   "term": "电线裸露",
+   "type": "ELECTRIC",
+   "level": "HIGH",
+   "hits": "电线裸露"
+  },
+  {
+   "term": "配电箱破损",
+   "type": "ELECTRIC",
+   "level": "HIGH",
+   "hits": "配电箱破损"
+  },
+  {
+   "term": "电动车入户充电",
+   "type": "FIRE",
+   "level": "CRITICAL",
+   "hits": "电动车入户充电+电动车"
+  },
+  {
+   "term": "消防通道被纸箱占用",
+   "type": "FIRE",
+   "level": "HIGH",
+   "hits": "消防通道被纸箱占用+消防通道"
+  },
+  {
+   "term": "安全出口堵塞",
+   "type": "FIRE",
+   "level": "HIGH",
+   "hits": "安全出口堵塞"
+  },
+  {
+   "term": "消火栓被遮挡",
+   "type": "FIRE",
+   "level": "HIGH",
+   "hits": "消火栓被遮挡"
+  },
+  {
+   "term": "楼道堆放杂物",
+   "type": "FIRE",
+   "level": "MEDIUM",
+   "hits": "楼道堆放杂物"
+  },
+  {
+   "term": "应急灯不亮",
+   "type": "ELECTRIC",
+   "level": "MEDIUM",
+   "hits": "应急灯不亮"
+  },
+  {
+   "term": "墙体开裂",
+   "type": "STRUCTURE",
+   "level": "HIGH",
+   "hits": "墙体开裂"
+  },
+  {
+   "term": "外墙脱落",
+   "type": "STRUCTURE",
+   "level": "HIGH",
+   "hits": "外墙脱落"
+  },
+  {
+   "term": "井盖缺失",
+   "type": "STRUCTURE",
+   "level": "MEDIUM",
+   "hits": "井盖缺失"
+  },
+  {
+   "term": "监控损坏",
+   "type": "OTHER",
+   "level": "MEDIUM",
+   "hits": "监控损坏"
+  }
+ ]
+}

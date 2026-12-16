@@ -1,0 +1,79 @@
+# ---------- 本机环境 / 构建产物（不入库）----------
+.gradle-home/
+.gradle/
+.kotlin/
+.tmp/
+_tmp/
+.android-home/
+.avd/
+.home/
+.tools/
+.secrets/
+.ref/
+node_modules/
+_npmcache/
+.npmcache/
+_pages/
+_imgs/
+dist/
+logs/
+*.log
+*.err
+*.apk
+*.aab
+*.iml
+*.hprof
+.DS_Store
+Thumbs.db
+.trash/
+.tmp-ui.xml
+_pdf_text.txt
+_check.py
+_pdf.py
+_topdf.ps1
+_topdf2.ps1
+.dsh-vision-router/
+
+# ---------- Android ----------
+android/.gradle/
+android/.kotlin/
+android/.idea/
+android/build/
+android/app/build/
+android/captures/
+android/.cxx/
+android/.externalNativeBuild/
+android/local.properties
+
+# ---------- *.mjs 默认忽略，只保留团队共用的脚本 ----------
+*.mjs
+!tools/mock-server/*.mjs
+!agent-gateway/src/*.mjs
+!agent-gateway/scripts/*.mjs
+!tools/agent-eval/*.mjs
+
+# ---------- 后端（backend/）----------
+backend/.env
+backend/.venv/
+backend/var/
+**/__pycache__/
+**/.mypy_cache/
+**/.pytest_cache/
+**/.ruff_cache/
+**/*.egg-info/
+*.pem
+
+# ---------- 电脑端（pc-admin/）----------
+pc-admin/node_modules/
+pc-admin/dist/
+pc-admin/dist-demo/
+pc-admin/.vite/
+pc-admin/.tmpbuild/
+admin-vue.html
+admin-vue-demo.html
+
+# ---------- 运行时与模型 ----------
+agent-gateway/runtime/
+
+# 临时提交信息文件
+.gitmsg.txt

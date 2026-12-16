@@ -1,0 +1,10 @@
+{
+  "name": "agent-gateway",
+  "private": true,
+  "type": "module",
+  "description": "安卓端本地智能体旁路网关：隐患建议 / 村务咨询 / 待办汇总，后端离线时降级不报错",
+  "scripts": {
+    "start": "node src/gateway.mjs",
+    "test": "node scripts/selftest.mjs"
+  }
+}

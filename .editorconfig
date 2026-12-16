@@ -1,0 +1,29 @@
+# 统一缩进与换行，避免跨编辑器改动产生整文件 diff。
+# 说明：本仓库的 Kotlin 另见 android/.editorconfig（同样规则，单独一份给 Android Studio 识别）。
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+[*.{kt,kts}]
+indent_size = 4
+max_line_length = 120
+
+[*.py]
+indent_size = 4
+max_line_length = 100
+
+[*.{md,markdown}]
+trim_trailing_whitespace = false
+max_line_length = off
+
+[*.{bat,cmd,ps1}]
+end_of_line = crlf
+
+[Makefile]
+indent_style = tab
