@@ -1,14 +1,14 @@
-# 社区智治 · 安卓端与本地智能体网关（个人作品归档）
+# 社区智治 · 安卓端与本地智能体网关
 
 > 河北师范大学软件工程 期末课程设计（24-S5-204 小组，3 人团队）
-> 本仓库为本人（安卓端）负责部分的独立归档：**安卓端 App、本地智能体旁路网关、交付文档与工具脚本**。
+> **项目性质**：3 人团队课程设计。本仓库是**本人负责部分**的独立归档：**安卓端 App、本地智能体旁路网关、交付文档与工具脚本**。
 > 后端（FastAPI + PostgreSQL 16 + Redis 7 + MinIO）与电脑端后台管理（Vue 3）分别由队友邓仕琛、杨凯完成，本仓库未包含其代码；团队分工与验收证据索引见 [CONTRIBUTORS.md](CONTRIBUTORS.md)。
 
 ## 项目概览
 
 - **安卓端**：Kotlin + Jetpack Compose 单 App 多角色，登录后按账号角色动态生成工作台，覆盖 **7 类角色、29 个页面**；接入 47 条业务接口（契约 v1.8 第 4 版，共 142 个接口操作），支持「真实后端 / 本地样例」双数据源切换。
 - **智能体网关（agent-gateway）**：零第三方依赖的 Node.js 旁路网关，接管「村务咨询 / 隐患建议 / 待办摘要」三条智能体路径，其余请求原样反代后端；可选接入本地 Ollama `qwen2.5:7b-instruct`，模型不可用或超时 8 秒时自动降级为检索式答案，接口形状不变；提供 `/__gateway/health`、`/__gateway/metrics`、`/__gateway/dashboard` 观测面。
-- **质量与规模**：Android 侧 82 个 Kotlin 文件 / 18,327 行（另有 7 个测试文件 386 行）；网关 1,019 行；测试用例 131 条（P0 58/58 通过）；交付版本 Android 0.8.4（versionCode 31）。
+- **质量与规模**：Android 侧 82 个 Kotlin 文件 / 18,327 行（另有 7 个测试文件 386 行）；网关 1,019 行；测试用例 131 条（P0 58/58 通过）；本归档的 Android 构建版本为 0.8.4（versionCode 31）。
 
 ## 仓内结构
 
@@ -75,3 +75,11 @@ agent-gateway/scripts/start.ps1 -Backend http://127.0.0.1:8000
 | 开发者（本人） | 安卓端 App；本地智能体旁路网关；交付文档与工具脚本 | `android/`、`agent-gateway/`、`docs/`、`tools/` |
 | 邓仕琛 | 后端服务（FastAPI + PostgreSQL 16 + Redis 7 + MinIO） | 团队仓库 `backend/`（未包含于本仓库） |
 | 杨凯 | 电脑端后台管理（Vue 3 + Vite 6） | 团队仓库 `pc-admin/`（未包含于本仓库） |
+
+---
+
+## 相关项目
+
+- [知序 ZhiXu · 个人学习助理 Agent](https://github.com/huaran-321/zhixu) — 个人独立完成，LangGraph + RAG + FastAPI + Vue3
+- [AI 数字教师 · Helper 核心服务](https://github.com/huaran-321/ai-digital-teacher-helper) — 3 人团队，本人负责 Helper 核心服务
+- [车险出单智能体 · 会话与智能体编排](https://github.com/huaran-321/car-insurance-agent) — 3 人团队，本人负责会话与智能体编排
